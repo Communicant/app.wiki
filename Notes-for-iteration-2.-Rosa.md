@@ -1,4 +1,9 @@
+### Routing the pages
+Is ok link them with `<a>` in the navigation bar????
+
+
 ### Events.
+link to each event `<a>`
 Notes from iteration 2
 events has to show:
 who create the event (created by:), parent1, parent2, mediator.
@@ -35,3 +40,15 @@ Level of importance: (be realistic with time in the estimations, count the numbe
 2. Old user stories from last iteration (big things we haven't done)
 3. If we have new user stories
  
+
+## Notes after iteration from the group
+
+#### Expenses 
+changing color in numbers (negative numbers are red and positive are green)jQuery??????
+reorganizing the table from Ruby side:
+   Costs are the main point and everything  goes around them (due date, description, amount, child's name)
+   Payments view will be on click on the cost and should show: date of payment, paid by, amount.
+For FE, jQuery selector on the symbol like a triangle or even clicking on the cost and showing the payments associated to this cost and an add a new payment
+
+#### Events
+linking every event to their details.

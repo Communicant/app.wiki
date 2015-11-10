@@ -1,4 +1,10 @@
-### Events notes are in the issue.
+### Events.
+Notes from iteration 2
+events has to show:
+who create the event (created by:), parent1, parent2, mediator.
+no sense to show the mediator
+children name
+pending should be a line of text saying that the event was confirmed and by who and time and date
 
 ### Expenses.
 The link should be expenses and no costs. (confusing)

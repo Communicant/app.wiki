@@ -9,3 +9,7 @@ Angular working in Ruby app
 
 Working on branches
 More testing and clicking (rails and FE)
+
+### We are stuck 
+
+Not getting earlier help

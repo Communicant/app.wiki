@@ -21,3 +21,17 @@ cost : due date : amount (red if is due date past)
     payments applied to this costs: who paid : when : amount (always in green)
     button to add a new payment
                total remain from the cost (cost-payments)
+
+# TODO list (backlog):
+1.fix expenses (open a new issue and estimate)
+2.fix events (open a new issues and estimate)
+
+If we have new user stories (new issue and estimate)
+
+Change iterations if we need it.
+
+Level of importance: (be realistic with time in the estimations, count the numbers S:3, M:5, L:8, XL:13)
+1. Punchlist (what was left in details from last iteration)
+2. Old user stories from last iteration (big things we haven't done)
+3. If we have new user stories
+ 
